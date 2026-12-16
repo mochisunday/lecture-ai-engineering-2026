@@ -1,5 +1,6 @@
 # 第2回 解答
 
+
 ## 演習
 
 - 使ったモデル・設定（`result.json` の `config` から）：`Qwen/Qwen3.5-0.8B`（`num_train_epochs=20`, `lora_r=16`, `lora_alpha=32`, `lr=2e-4`, `seed=42`, `do_sample=False`）
